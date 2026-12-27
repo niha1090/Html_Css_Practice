@@ -1,0 +1,13 @@
+    div {
+        height: 400px;
+        background-image: url(./TakeThi.jpg);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        background-attachment: fixed;
+    }
+
+    p {
+        color: rgb(36, 116, 119);
+        font-family: "Playwrite BE WAL Guides", cursive;
+    }
